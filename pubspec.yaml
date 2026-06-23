@@ -1,0 +1,34 @@
+name: flutter_hand_gesture
+description: A Flutter package for real-time hand gesture recognition using on-device ML. Supports custom gestures, landmark detection, and stream-based API. No internet required.
+version: 0.1.0
+homepage: https://github.com/srisivas/flutter_hand_gesture
+repository: https://github.com/srisivas/flutter_hand_gesture
+issue_tracker: https://github.com/srisivas/flutter_hand_gesture/issues
+
+topics:
+  - gesture
+  - hand-tracking
+  - mediapipe
+  - camera
+  - machine-learning
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0'
+
+dependencies:
+  camera: ^0.12.0
+  flutter:
+    sdk: flutter
+  # On-device hand landmark detection (MediaPipe/TFLite, bundled models,
+  # runs in a background isolate). Feeds real 21-point landmarks into
+  # GestureClassifier.
+  hand_detection: ^3.1.2
+  path_provider: ^2.1.2
+
+dev_dependencies:
+  flutter_lints: ^3.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
