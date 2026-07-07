@@ -1,6 +1,6 @@
 name: flutter_hand_gesture
 description: A Flutter package for real-time hand gesture recognition using on-device ML. Supports custom gestures, landmark detection, and stream-based API. No internet required.
-version: 0.1.0
+version: 2.0.0
 homepage: https://github.com/srisivas/flutter_hand_gesture
 repository: https://github.com/srisivas/flutter_hand_gesture
 issue_tracker: https://github.com/srisivas/flutter_hand_gesture/issues

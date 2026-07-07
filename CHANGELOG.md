@@ -1,3 +1,11 @@
+## 2.0.0
+
+* Tamil/ISL sign language preset (15 signs + 5 vowel fingerspelling).
+* Gesture sequence recognition with stream binding and progress tracking.
+* Sequence progress painter widget.
+* Gesture → Action mapper with accessibility and presentation presets.
+* No breaking changes to the v0.2.0 API.
+
 ## 0.1.0
 
 * Initial release.
